@@ -2,7 +2,6 @@
   "name": "kopi-cincau-craft",
   "version": "1.0.0",
   "description": "Game interaktif pemesanan Kopi Cincau dengan dashboard Admin",
-  "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },

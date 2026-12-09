@@ -5,7 +5,7 @@ const ordersHandler = require("./api/orders");
 const orderByIdHandler = require("./api/orders/[id]");
 
 const PORT = Number(process.env.PORT) || 3000;
-const ROOT_DIR = __dirname;
+const ROOT_DIR = path.join(__dirname, "public");
 
 const MIME_TYPES = {
   ".html": "text/html; charset=utf-8",
